@@ -17,5 +17,33 @@ __pycache__/
 .vscode/
 .idea/
 
-.continue/agents/new-config.yaml
-.continue/agents/new-config.yaml
+# Fichiers médias (trop volumineux pour Git)
+media_files/
+*.mp4
+*.mp3
+*.wav
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+
+# Logs
+*.log
+logs/
+
+# Temporaires
+*.tmp
+*.swp
+*.swo
+
+# Système
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Autres environnements
+.env.local
+.env.development
+.env.production
+.env.test
